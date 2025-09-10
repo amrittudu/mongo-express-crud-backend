@@ -93,6 +93,7 @@ exports.addProduct = async (req,res) => {
         const product = new Product(req.body);
         await product.save();
         res.status(200).json( product);
+        console.log("a new line added here");
     }
     catch(error) {
         res.status(500).json( {message : error.message} )
